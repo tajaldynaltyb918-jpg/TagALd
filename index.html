@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شركة تاج الدبن الطيب </title>
+  <style>
+    body{
+      margin:0;
+      font-family: Tahoma, Arial, sans-serif;
+      background:#f4f6f8;
+      color:#333;
+    }
+    header{
+      background:#1e3c72;
+      background:linear-gradient(to left,#1e3c72,#2a5298);
+      color:#fff;
+      padding:20px;
+    }
+    header h1{
+      margin:0;
+    }
+    nav{
+      margin-top:10px;
+    }
+    nav a{
+      color:#fff;
+      margin-left:15px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    nav a:hover{
+      text-decoration:underline;
+    }
+    .hero{
+      padding:60px 20px;
+      text-align:center;
+      background:#fff;
+    }
+    .hero h2{
+      font-size:32px;
+      margin-bottom:10px;
+    }
+    .hero p{
+      font-size:18px;
+      max-width:700px;
+      margin:auto;
+    }
+    .sections{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:40px 20px;
+    }
+    .box{
+      background:#fff;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+    .box h3{
+      margin-top:0;
+      color:#2a5298;
+    }
+    .contact{
+      background:#2a5298;
+      color:#fff;
+      padding:40px 20px;
+    }
+    .contact form{
+      max-width:500px;
+      margin:auto;
+    }
+    .contact input,.contact textarea{
+      width:100%;
+      padding:10px;
+      margin-bottom:10px;
+      border:none;
+      border-radius:5px;
+    }
+    .contact button{
+      padding:10px 20px;
+      border:none;
+      background:#1e3c72;
+      color:#fff;
+      font-size:16px;
+      cursor:pointer;
+      border-radius:5px;
+    }
+    footer{
+      background:#111;
+      color:#ccc;
+      text-align:center;
+      padding:15px;
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>شركة  تاج الدين الطيب</h1>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">الخدمه المتوفره عندي</a>
+    <a href="#about">من انا</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <img src="imgs/FB_IMG_1736124023939.jpg" alt="صورة تعبر عن التقنية" class="hero-img">
+    <div class="text-section">
+            <h4 class="role-tag">مطور واجهات أمامية</h4>
+            <h1 class="name">تاج <span>الدين</span></h1>
+            <p class="bio">
+                خبير في بناء وتصميم المواقع الإلكترونية، أركز على تقديم تجارب مستخدم استثنائية من خلال دمج الجمالية البرمجية مع الأداء العالي. متخصص في تحويل الرؤى المعقدة إلى واجهات رقمية بسيطة وفعالة باستخدام أحدث معايير الويب.
+<section class="sections" id="services">
+  <div class="box">
+    <h3>تصميم مواقع</h3>
+    <p>نصمم مواقع جذابة وسهلة الاستخدام ومتوافقة مع جميع الأجهزة.</p>
+  </div>
+  <div class="box">
+    <h3>برمجة أنظمة</h3>
+    <p>نطور أنظمة إدارية وويب حسب طلب العميل وبأسلوب منظم.</p>
+  </div>
+  <div class="box">
+    <h3>المساعده من فريق IT</h3>
+    <p>نقدم دعم فني مستمر وحلول سريعة للمشاكل التقنية.</p>
+  </div>
+</section>
+
+<section class="sections" id="about">
+  <div class="box">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 style="text-align:center;">تواصل معي شخصيا</h2>
+  <form onsubmit="sendMessage(event)">
+    <input type="text" placeholder="الاسم" required>
+    <input type="email" placeholder="البريد الإلكتروني" required>
+    <textarea rows="5" placeholder="رسالتك" required></textarea>
+    <button type="submit">إرسال</button>
+  </form>
+</section>
+
+
+
+<script>
+  function sendMessage(e){
+    e.preventDefault();
+    alert('تم إرسال رسالتك بنجاح، سنقوم بالرد عليك قريباً');
+  }
+</script>
+
+</body>
+</html>
